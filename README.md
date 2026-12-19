@@ -10,6 +10,11 @@
 
 DOBERMAN X examines the physical and financial foundations of Europe’s AI buildout: data centre development, electricity markets and grids, infrastructure economics and capital investment. Research tracks what has been announced, what primary records establish and what remains uncertain.
 
+## Open releases
+
+- [Open Intelligence v0.1.0](https://github.com/doberman-x/open-intelligence/releases/tag/v0.1.0): A reproducible, source-linked snapshot of selected European data-centre grid connection evidence and an offline Python CLI.
+- [Open Calculation Intelligence v0.7](https://github.com/doberman-x/data-centre-economics/releases/tag/v0.7): Five offline data-centre economics tools. CLI-first; full native Codex compatibility is not claimed.
+
 ## Analytical tools
 
 - [Electricity Price Explorer](https://dobermanx.com/tools/electricity-prices): Compare Eurostat electricity prices by country, period, consumption band and tax treatment.
