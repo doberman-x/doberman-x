@@ -12,8 +12,8 @@ DOBERMAN X examines the physical and financial foundations of Europe’s AI buil
 
 ## Open releases
 
-- [Open Intelligence v0.1.0](https://github.com/doberman-x/open-intelligence/releases/tag/v0.1.0): A reproducible, source-linked snapshot of selected European data-centre grid connection evidence and an offline Python CLI.
-- [Open Calculation Intelligence v0.7](https://github.com/doberman-x/data-centre-economics/releases/tag/v0.7): Five offline data-centre economics tools. CLI-first; full native Codex compatibility is not claimed.
+- [European Data Centre Grid Connections · Open Intelligence v0.1.0](https://github.com/doberman-x/european-data-centre-grid-connections/releases/tag/v0.1.0): A reproducible, source-linked snapshot of selected European data-centre grid connection evidence and an offline Python CLI.
+- [Data Centre Cost Calculators · Open Calculation Intelligence v0.7](https://github.com/doberman-x/data-centre-cost-calculators/releases/tag/v0.7): Five offline data-centre economics tools. CLI-first; full native Codex compatibility is not claimed.
 
 ## Analytical tools
 
